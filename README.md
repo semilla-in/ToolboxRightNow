@@ -10,6 +10,12 @@
 
 ToolboxRightNow es una barra de acceso rápido para Windows. Permanece oculta en un borde de la pantalla y se despliega al acercar el cursor. Su cielo cambia según la hora, y tus enlaces pueden cambiar con cada momento del día.
 
+## Novedades de la versión 1.2
+
+- **Espacios de trabajo:** reúne las carpetas, la terminal, los sitios web, los archivos y los programas de un proyecto, y ábrelos todos con un clic. También puedes guardar en uno las carpetas y los programas que tienes abiertos.
+- **Aspecto de Windows 11:** la barra, los menús y el panel de configuración siguen el tema claro u oscuro y el color de énfasis de Windows.
+- **Menús con iconos:** cada opción tiene el suyo, y las que agregas muestran el icono de su programa.
+
 ## Novedades de la versión 1.1
 
 - **Acciones en serie:** marca con un visto cada elemento que ejecutas, para saber cuáles ya hiciste y cuáles faltan.
@@ -18,6 +24,7 @@ ToolboxRightNow es una barra de acceso rápido para Windows. Permanece oculta en
 ## Características
 
 - **Todo a un clic:** carpetas, archivos, programas y sitios web, con separadores, nombres e iconos a tu gusto.
+- **Espacios de trabajo:** un clic abre todo lo de un proyecto, en el orden que elijas. Cada carpeta puede abrirse en el explorador, en la terminal o en VS Code.
 - **Archivos recientes:** deja el cursor sobre una carpeta para ver sus diez elementos más recientes.
 - **Arrastrar y soltar:** copia o mueve archivos a una carpeta de la barra, o ábrelos con un programa o script.
 - **Menú del clic derecho:** abre en el explorador, cmd, VS Code o Claude, ejecuta como administrador o con parámetros, elimina el elemento de la barra y agrega tus propias opciones.
@@ -45,7 +52,7 @@ El programa no tiene firma digital, así que Windows puede mostrar una advertenc
 1. Acerca el cursor a la pestaña del borde derecho de la pantalla.
 2. Haz clic en el icono de la cabecera para abrir **Configuración**.
 3. Agrega sitios web, archivos o carpetas con los botones superiores, o arrástralos a la barra.
-4. Abre **Preferencias** con el engranaje para ajustar el resto.
+4. Ajusta el resto en las páginas de la izquierda.
 
 | Para… | Haz esto |
 |---|---|
@@ -54,14 +61,20 @@ El programa no tiene firma digital, así que Windows puede mostrar una advertenc
 | Ordenar los enlaces | Arrastra una fila sobre otra |
 | Mover la barra | Arrastra su cabecera hacia arriba o abajo |
 | Mover archivos en lugar de copiarlos | Mantén `Mayús` al soltarlos |
+| Crear un espacio de trabajo | Configuración, **Espacios de trabajo**, **Nuevo espacio de trabajo** |
+| Abrir solo una parte de un espacio | Deja el cursor sobre él y elige un elemento de la lista |
 | Eliminar un elemento | Clic derecho sobre él y luego **Eliminar de la barra** |
-| Marcar lo que ejecutas | Activa **Marcar los ítems al ejecutarlos**, en Preferencias |
+| Marcar lo que ejecutas | Activa **Marcar los ítems al ejecutarlos**, en la página General |
 | Reiniciar una serie | Clic en la flecha circular al final de la barra |
 | Cerrar la aplicación | Clic derecho en el icono de la bandeja y luego **Salir** |
 
 ## Privacidad
 
 Tus enlaces y preferencias se guardan solo en tu equipo, en `%LOCALAPPDATA%\ToolboxRightNow`. La aplicación se conecta a internet para consultar en GitHub si hay una versión más actual y para obtener los datos de los sitios web que agregas.
+
+## Créditos
+
+Los iconos de los menús y del panel son de [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons), © 2020 Microsoft Corporation, con [licencia MIT](https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE).
 
 ---
 <p align="center">
