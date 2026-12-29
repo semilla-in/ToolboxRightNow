@@ -62,9 +62,14 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 El resultado queda en `bin\ToolboxRightNow.exe`.
 
 ---
-<div align="center">
-  <img src="semilla_logo.png" height="32">
-  <span>Una iniciativa en pro de la educación desde un enfoque humanista, apoyada en la tecnología, el arte y el diseño.</span>
-  [Semilla](https://semilla.in)
-</div>
+<p align="center">
+  <a href="https://semilla.in">
+    <img src="semilla_logo.png" height="32" alt="Semilla">
+  </a>
+<br>
+  <sub>Una iniciativa en pro de la educación desde un enfoque humanista,<br>
+  apoyada en la tecnología, el arte y el diseño.</sub>
+<br>
+  <a href="https://semilla.in"><b>semilla.in</b></a>
+</p>
  
