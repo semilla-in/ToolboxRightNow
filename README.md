@@ -5,7 +5,7 @@
 <h1 align="center">ToolboxRightNow</h1>
 
 <p align="center">
-  Tus carpetas, archivos, programas y sitios web, siempre al borde de la pantalla.
+  <b>Tus carpetas, archivos, programas y sitios web, siempre al borde de la pantalla.</b>
 </p>
 
 ToolboxRightNow es una barra de acceso rápido para Windows. Permanece oculta en un borde de la pantalla y se despliega al acercar el cursor. Su cielo cambia según la hora, y tus enlaces pueden cambiar con cada momento del día.
@@ -62,8 +62,9 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 El resultado queda en `bin\ToolboxRightNow.exe`.
 
 ---
-<p align="center">
+<div align="center">
   <img src="semilla_logo.png" height="32">
   <span>Una iniciativa en pro de la educación desde un enfoque humanista, apoyada en la tecnología, el arte y el diseño.</span>
-</p>
- [Semilla](https://semilla.in).
+  [Semilla](https://semilla.in)
+</div>
+ 
