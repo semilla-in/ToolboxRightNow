@@ -51,16 +51,6 @@ El programa no tiene firma digital, así que Windows puede mostrar una advertenc
 
 Tus enlaces y preferencias se guardan solo en tu equipo, en `%LOCALAPPDATA%\ToolboxRightNow`. La aplicación se conecta a internet para consultar en GitHub si hay una versión más actual y para obtener los datos de los sitios web que agregas.
 
-## Compilación
-
-No hace falta Visual Studio. En PowerShell, desde la carpeta del proyecto:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\build.ps1
-```
-
-El resultado queda en `bin\ToolboxRightNow.exe`.
-
 ---
 <p align="center">
   <a href="https://semilla.in">
