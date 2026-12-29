@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="design/logo.png" alt="Logo de ToolboxRightNow" width="140">
+  <img src="logo.png" alt="Logo de ToolboxRightNow" width="140">
 </p>
 
 <h1 align="center">ToolboxRightNow</h1>
