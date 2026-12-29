@@ -62,5 +62,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 El resultado queda en `bin\ToolboxRightNow.exe`.
 
 ## Créditos
-
-Creado por [Semilla](https://github.com/semilla-in).
+---
+<img src="semilla_logo.png" height="32">
+Una iniciativa en pro de la educación desde un enfoque humanista, apoyada en la tecnología, el arte y el diseño.
+Creado por [Semilla](https://semilla.in).
