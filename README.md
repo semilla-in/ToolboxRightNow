@@ -10,16 +10,17 @@
 
 ToolboxRightNow es una barra de acceso rápido para Windows. Permanece oculta en un borde de la pantalla y se despliega al acercar el cursor. Su cielo cambia según la hora, y tus enlaces pueden cambiar con cada momento del día.
 
-## Novedades de la versión 1.2
+## Descarga
 
-- **Espacios de trabajo:** reúne las carpetas, la terminal, los sitios web, los archivos y los programas de un proyecto, y ábrelos todos con un clic. También puedes guardar en uno las carpetas y los programas que tienes abiertos.
-- **Aspecto de Windows 11:** la barra, los menús y el panel de configuración siguen el tema claro u oscuro y el color de énfasis de Windows.
-- **Menús con iconos:** cada opción tiene el suyo, y las que agregas muestran el icono de su programa.
+<p align="center">
+  <a href="https://github.com/semilla-in/ToolboxRightNow/releases/latest/download/ToolboxRightNow.exe">
+    <img src="descargar.png" alt="Descargar ToolboxRightNow para Windows" width="320">
+  </a>
+</p>
 
-## Novedades de la versión 1.1
-
-- **Acciones en serie:** marca con un visto cada elemento que ejecutas, para saber cuáles ya hiciste y cuáles faltan.
-- **Eliminar desde la barra:** quita un elemento con el clic derecho, sin abrir Configuración. El archivo o la carpeta original se conserva.
+<p align="center">
+  <a href="NOVEDADES.md"><b>Novedades de cada versión</b></a> · <a href="https://github.com/semilla-in/ToolboxRightNow/releases">Versiones anteriores</a>
+</p>
 
 ## Características
 
@@ -38,7 +39,7 @@ ToolboxRightNow es una barra de acceso rápido para Windows. Permanece oculta en
 
 ## Instalación
 
-1. Descarga `ToolboxRightNow.exe` desde [Releases](https://github.com/semilla-in/ToolboxRightNow/releases).
+1. [Descarga `ToolboxRightNow.exe`](#descarga).
 2. Guárdalo en una carpeta fija y ábrelo. No necesita instalador.
 
 Para actualizar, cierra la aplicación, reemplaza el archivo por el nuevo y ábrelo. Tus enlaces y preferencias se conservan.
