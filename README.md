@@ -88,6 +88,8 @@ Tus enlaces y preferencias se guardan solo en tu equipo, en `%LOCALAPPDATA%\Tool
 
 Los iconos de los menús y del panel son de [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons), © 2020 Microsoft Corporation, con [licencia MIT](https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE).
 
+El logo de Windows es una marca de Microsoft. Aquí solo indica con qué sistema funciona la aplicación.
+
 ---
 <p align="center">
   <a href="https://semilla.in">
