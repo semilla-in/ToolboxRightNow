@@ -8,6 +8,17 @@
   <b>Tus carpetas, programas y sitios web, siempre al borde de la pantalla.</b>
 </p>
 
+<p align="center">
+  <a href="https://github.com/semilla-in/ToolboxRightNow/releases/latest"><b>Versión 1.2</b></a> · 29 de diciembre de 2026
+</p>
+
+<p align="center">
+  <a href="https://github.com/topics/desktop"><code>desktop</code></a>
+  <a href="https://github.com/topics/launcher"><code>launcher</code></a>
+  <a href="https://github.com/topics/productivity"><code>productivity</code></a>
+  <a href="https://github.com/topics/windows"><code>windows</code></a>
+</p>
+
 ToolboxRightNow es una barra de acceso rápido para Windows. Permanece oculta en un borde de la pantalla y se despliega al acercar el cursor. Su cielo cambia según la hora, y tus enlaces pueden cambiar con cada momento del día.
 
 <p align="center">
