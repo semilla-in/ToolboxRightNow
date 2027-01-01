@@ -95,6 +95,50 @@ El programa no tiene firma digital, así que Windows puede mostrar una advertenc
 
 Tus enlaces y preferencias se guardan solo en tu equipo, en `%LOCALAPPDATA%\ToolboxRightNow`. La aplicación se conecta a internet para consultar en GitHub si hay una versión más actual y para obtener los datos de los sitios web que agregas.
 
+## Preguntas frecuentes
+
+<details>
+<summary><b>¿Tengo que instalarlo?</b></summary>
+
+No. Guarda el archivo en una carpeta fija y ábrelo.
+
+</details>
+
+<details>
+<summary><b>¿Por qué Windows puede mostrar una advertencia?</b></summary>
+
+Porque el programa no tiene firma digital. La advertencia puede aparecer la primera vez que lo abres.
+
+</details>
+
+<details>
+<summary><b>¿Cómo lo actualizo sin perder mis enlaces?</b></summary>
+
+Cierra la aplicación, reemplaza el archivo por el nuevo y ábrelo. Tus enlaces y preferencias se conservan.
+
+</details>
+
+<details>
+<summary><b>¿Puedo abrir todo lo de un proyecto a la vez?</b></summary>
+
+Sí. Un espacio de trabajo reúne sus carpetas, archivos, programas y sitios web, y los abre con un clic.
+
+</details>
+
+<details>
+<summary><b>¿Puedo pasar mi barra a otro equipo?</b></summary>
+
+Sí. Exporta tu configuración en un solo archivo e impórtala en el otro equipo.
+
+</details>
+
+<details>
+<summary><b>¿Qué pasa con mis datos?</b></summary>
+
+Se guardan solo en tu equipo. La aplicación se conecta a internet para consultar si hay una versión nueva y para obtener los datos de los sitios web que agregas.
+
+</details>
+
 ## Créditos
 
 Los iconos de los menús y del panel son de [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons), © 2020 Microsoft Corporation, con [licencia MIT](https://github.com/microsoft/fluentui-system-icons/blob/main/LICENSE).
